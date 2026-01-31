@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sudoku Solver</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Sudoku Solver</h1>
+      <p>
+        Isi angka 1–9. Klik <b>Solve</b> untuk menyelesaikan menggunakan algoritma
+        <i>backtracking.</i>
+      </p>
+
+      <div id="grid" class="grid" aria-label="Sudoku grid"></div>
+
+      <div class="toolbar">
+        <button class="primary" id="btnSolve">Solve</button>
+        <button class="danger" id="btnClear">Clear</button>
+        <button id="btnCheck">Check Konflik</button>
+      </div>
+
+      <div class="small">
+        Tips: Hapus pakai <span class="kbd">Backspace</span> atau <span class="kbd">Delete</span>.
+      </div>
+    </div>
+
+    <div class="card panel">
+      <h2>Status</h2>
+      <div id="status" class="status">Siap.</div>
+
+      <div class="hint">
+        <b>Aturan:</b> Tidak boleh ada angka sama dalam satu baris, kolom, dan blok 3×3. <br/>
+        <b>Catatan:</b> Solver akan menolak input yang sudah konflik sejak awal.
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
